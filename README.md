@@ -93,7 +93,7 @@ See the [release notes](docs/release-notes/v0.2.0.md) for details.
 
 1. Download the installer for your system from the [Releases](https://github.com/JGugino/world-hop/releases) page:
    - **Windows:** unzip `WorldHop-<version>-windows-amd64.zip` and run `worldhop.exe`.
-   - **macOS:** open `WorldHop-<version>.dmg` and drag `WorldHop.app` out. It is not code-signed yet, so on first launch right-click it and choose **Open**. It lives in the menu bar.
+   - **macOS (Apple Silicon):** open `WorldHop-<version>.dmg` and drag `WorldHop.app` to Applications. The `.dmg` is built for Apple Silicon (M1 or newer); Intel Macs can build from source (see below). It is not code-signed or notarized yet, so on first launch right-click it and choose **Open** (on recent macOS, if that is not offered, use **System Settings > Privacy & Security > Open Anyway**). It lives in the menu bar.
    - **Linux:** install the `.deb` (`sudo apt install ./worldhop_<version>_amd64.deb`), or unpack the `.tar.gz` and run `worldhop`. The tray needs a desktop with AppIndicator support (on GNOME, the `gnome-shell-extension-appindicator` extension).
 2. Click the WorldHop icon in your tray and choose **Open Web View**.
 3. Go to **Cloud account** and click **Connect** on Google Drive.

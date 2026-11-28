@@ -19,7 +19,7 @@ Install WorldHop on every computer you want to keep in sync.
 | System | Steps |
 |---|---|
 | Windows | Unzip `WorldHop-<version>-windows-amd64.zip` and run `worldhop.exe`. The app is not code-signed yet, so Windows may show a SmartScreen warning. Choose **More info**, then **Run anyway**. |
-| macOS | Open `WorldHop-<version>.dmg` and drag **WorldHop** to Applications. The app is not notarized yet, so the first time, right-click it and choose **Open**, then confirm. |
+| macOS (Apple Silicon) | Open `WorldHop-<version>.dmg` and drag **WorldHop** to Applications. The download is built for Apple Silicon Macs (M1 or newer); it is not built for Intel Macs. The app is not code-signed or notarized yet, so the first time, right-click it and choose **Open**, then confirm. If macOS does not offer **Open**, go to **System Settings > Privacy & Security** and choose **Open Anyway** for WorldHop. WorldHop has no Dock icon: look for it in the menu bar. |
 | Linux | Install the `.deb` with `sudo apt install ./worldhop_<version>_amd64.deb`, or unpack the `.tar.gz` and run `worldhop`. The tray icon needs a desktop with AppIndicator support (on GNOME, install the AppIndicator extension). |
 
 ## 3. Meet the tray menu
