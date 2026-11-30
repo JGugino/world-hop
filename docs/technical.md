@@ -76,7 +76,7 @@ Local API hardening (`hostGuard`): requests whose `Host` is not `127.0.0.1` or `
 
 ### 2.3 Opening the UI
 
-By default (`!webview` build tag) the UI opens in the default browser: `rundll32 url.dll,FileProtocolHandler` on Windows, `open` on macOS, `xdg-open` on Linux. A build with `-tags webview` (needs cgo and a platform webview) opens a native 900x650 window instead and falls back to the browser if it cannot be created. The released Windows and Linux binaries use the browser path.
+By default (`!webview` build tag) the UI opens in the default browser: `rundll32 url.dll,FileProtocolHandler` on Windows, `open` on macOS, `xdg-open` on Linux. A build with `-tags webview` (needs cgo and a platform webview) opens a native 900x650 window instead and falls back to the browser if it cannot be created. The released Windows, Linux and macOS binaries use the browser path (the macOS release is a cgo build for the tray, but without the `webview` tag).
 
 ### 2.4 Local API
 
@@ -348,7 +348,7 @@ Never commit real IDs. End users need no `.env` or config file.
 
 Pushing a tag `v*` (or manual dispatch) runs `release.yml`: checks (UI build, `go vet`, `go test -race`), then a package job per OS (Linux `.deb` and `.tar.gz`, macOS `.dmg`, Windows `.zip` with README), then, for tags only, a **draft** GitHub release with the installers attached for review. Repository secrets used: `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GUMROAD_PRODUCT_ID`, `PURCHASE_URL`.
 
-Installers: `WorldHop-<version>-windows-amd64.zip`, `WorldHop-<version>.dmg` (unsigned `WorldHop.app`, no Dock icon), `worldhop_<version>_amd64.deb` and `worldhop-<version>-linux-amd64.tar.gz`. The Linux tray needs an AppIndicator-capable desktop.
+Installers: `WorldHop-<version>-windows-amd64.zip`, `WorldHop-<version>.dmg` (unsigned `WorldHop.app`, no Dock icon; built natively on the `macos-latest` runner, so Apple Silicon arm64 only, no Intel build in releases), `worldhop_<version>_amd64.deb` and `worldhop-<version>-linux-amd64.tar.gz`. The Linux tray needs an AppIndicator-capable desktop.
 
 ## 10. Testing
 

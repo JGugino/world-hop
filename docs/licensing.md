@@ -48,8 +48,11 @@ A build without a product ID still runs but cannot activate Pro.
 ## Installers
 
 - Windows: `WorldHop-<version>-windows-amd64.zip` (unzip and run `worldhop.exe`).
-- macOS: `WorldHop-<version>.dmg` with an unsigned `WorldHop.app` (no Dock icon;
-  lives in the menu bar). First launch: right-click, Open.
+- macOS: `WorldHop-<version>.dmg` with an unsigned, un-notarized `WorldHop.app`
+  (no Dock icon; lives in the menu bar). Built on the GitHub `macos-latest`
+  runner, so it is Apple Silicon (arm64) only; Intel Macs need
+  `make release-mac` on an Intel Mac or `MAC_ARCHS=amd64`. First launch:
+  right-click, Open (or Privacy & Security > Open Anyway).
 - Linux: `worldhop_<version>_amd64.deb` and a `.tar.gz`. The tray needs an
   AppIndicator-capable desktop.
 
