@@ -172,3 +172,7 @@ The source is available under the [Functional Source License, Version 1.1, MIT F
 research and contributing changes, but you may not offer it or a modified version as a competing
 commercial product or service. Each release becomes available under the MIT license two years after
 it is published. See the license text for the exact terms.
+
+---
+
+<p align="center"><sub>Made by <a href="https://gugino.org">Gugino Software Solutions</a></sub></p>
